@@ -3,7 +3,7 @@
 
 **Version:** 1.0
 **Team members:** Abdullah Bin Zubair, Aazeb Ali Malik
-**Project type:** Five-person team project
+**Project type:** Joint work of a five-person team
 **Status:** Draft for Claude Code build
 
 > Naming note: "CorpCompass" is a placeholder. Find/replace across all docs once you pick a final name.
