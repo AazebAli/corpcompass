@@ -2,7 +2,8 @@
 ### Multi-Tenant Company Knowledge & Onboarding Platform with Scoped RAG Chatbot
 
 **Version:** 1.0
-**Owner:** Abdullah Bin Zubair
+**Team members:** Abdullah Bin Zubair, Aazeb Ali Malik
+**Project type:** Joint work of a five-person team
 **Status:** Draft for Claude Code build
 
 > Naming note: "CorpCompass" is a placeholder. Find/replace across all docs once you pick a final name.
